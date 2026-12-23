@@ -1,14 +1,14 @@
 {
   "product": "yak.fish",
-  "updatedAt": "2026-12-23T01:12:44.722Z",
+  "updatedAt": "2026-12-23T07:39:28.439Z",
   "degraded": false,
   "sourceCount": 43,
   "okSourceCount": 32,
   "brokenSourceCount": 11,
-  "latestStoryCount": 236,
+  "latestStoryCount": 230,
   "latestMultiSourceCount": 0,
-  "archiveStoryCount": 667,
-  "appendedStoryCount": 115,
+  "archiveStoryCount": 670,
+  "appendedStoryCount": 100,
   "latestPath": "public/cache/latest.json",
   "archiveDir": "public/archive"
 }
